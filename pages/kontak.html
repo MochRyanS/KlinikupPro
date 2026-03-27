@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Klinikkupro</title>
+    <meta name="description"
+        content="Hubungi Klinikkupro melalui telepon, WhatsApp, atau kunjungi langsung klinik kami. Kami siap membantu Anda.">
+    <link rel="stylesheet" crossorigin href="/assets/style.css">
+</head>
+
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar">
+        <div class="container navbar__inner">
+            <a href="/index.html" class="navbar__logo">
+                <img src="https://mgx-backend-cdn.metadl.com/generate/images/671571/2026-03-27/7c603403-31fc-4a28-a934-23c91296d084.png"
+                    alt="Logo Klinikkupro" style="width:40px;height:40px;object-fit:cover;">
+                <div class="navbar__logo-text">Klinikku<span>pro</span></div>
+            </a>
+            <ul class="navbar__menu" id="navMenu">
+                <li><a href="/index.html" class="navbar__link">Beranda</a></li>
+                <li><a href="./profil.html" class="navbar__link">Tentang Kami</a></li>
+                <li><a href="./layanan.html" class="navbar__link">Layanan</a></li>
+                <li><a href="./jadwal.html" class="navbar__link">Jadwal Dokter</a></li>
+                <li><a href="./kontak.html" class="navbar__link navbar__link--active">Kontak</a></li>
+                <li><a href="./jadwal.html#booking" class="btn btn--primary navbar__cta">Booking Online</a></li>
+            </ul>
+            <button class="navbar__toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========== PAGE HEADER ========== -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Hubungi Kami</h1>
+            <p>Kami selalu siap mendengar dan membantu Anda. Jangan ragu untuk menghubungi kami kapan saja.</p>
+        </div>
+    </section>
+
+    <!-- ========== KONTAK SECTION ========== -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Info Kontak -->
+                <div>
+                    <h2 style="font-size: 1.6rem; font-weight: 600; color: #2c3e50; margin-bottom: 8px;">Informasi
+                        Kontak</h2>
+                    <p style="color: #6c757d; margin-bottom: 32px; line-height: 1.7;">
+                        Anda bisa menghubungi kami melalui berbagai cara di bawah ini. Tim kami akan merespons secepat
+                        mungkin.
+                    </p>
+
+                    <div class="contact-info__item">
+                        <div class="contact-info__icon">📍</div>
+                        <div class="contact-info__text">
+                            <h4>Alamat Klinik</h4>
+                            <p>Jl. Kesehatan No. 123, Kelurahan Sehat,<br>Kecamatan Bugar, Jakarta Selatan 12345</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info__item">
+                        <div class="contact-info__icon">📞</div>
+                        <div class="contact-info__text">
+                            <h4>Telepon</h4>
+                            <p>(021) 1234-5678</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info__item">
+                        <div class="contact-info__icon">💬</div>
+                        <div class="contact-info__text">
+                            <h4>WhatsApp</h4>
+                            <p>
+                                <a href="https://wa.me/6281234567890" target="_blank"
+                                    style="color: #25d366; font-weight: 600;">
+                                    0812-3456-7890 (Klik untuk chat)
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info__item">
+                        <div class="contact-info__icon">✉️</div>
+                        <div class="contact-info__text">
+                            <h4>Email</h4>
+                            <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__"
+                                    data-cfemail="bed7d0d8d1fed5d2d7d0d7d5d5cbceccd190d7da">[email&#160;protected]</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info__item">
+                        <div class="contact-info__icon">🕐</div>
+                        <div class="contact-info__text">
+                            <h4>Jam Operasional</h4>
+                            <p>
+                                Senin – Jumat: 08:00 – 20:00<br>
+                                Sabtu: 08:00 – 14:00<br>
+                                Minggu & Hari Libur: Tutup
+                            </p>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 24px;">
+                        <a href="https://wa.me/6281234567890?text=Halo%20Klinikkupro%2C%20saya%20ingin%20bertanya%20tentang%20layanan%20klinik."
+                            target="_blank" class="btn btn--whatsapp">💬 Chat WhatsApp Sekarang</a>
+                    </div>
+                </div>
+
+                <!-- Form Kontak -->
+                <div>
+                    <div class="booking-form">
+                        <h3>✉️ Kirim Pesan</h3>
+                        <form id="contactForm" action="#" method="post">
+                            <div class="form-group">
+                                <label for="contact-nama">Nama Lengkap</label>
+                                <input type="text" id="contact-nama" name="nama" placeholder="Masukkan nama Anda"
+                                    required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email">Email</label>
+                                <input type="email" id="contact-email" name="email" placeholder="contoh@email.com"
+                                    required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-telepon">Nomor Telepon / WhatsApp</label>
+                                <input type="tel" id="contact-telepon" name="telepon" placeholder="08123456789">
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-subjek">Subjek</label>
+                                <select id="contact-subjek" name="subjek" required>
+                                    <option value="">— Pilih Subjek —</option>
+                                    <option value="informasi">Informasi Layanan</option>
+                                    <option value="booking">Booking & Jadwal</option>
+                                    <option value="keluhan">Keluhan & Saran</option>
+                                    <option value="kerjasama">Kerjasama</option>
+                                    <option value="lainnya">Lainnya</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-pesan">Pesan</label>
+                                <textarea id="contact-pesan" name="pesan" placeholder="Tuliskan pesan Anda di sini..."
+                                    required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary"
+                                style="width: 100%; justify-content: center;">Kirim Pesan</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== GOOGLE MAPS ========== -->
+    <section class="section section--alt">
+        <div class="container">
+            <h2 class="section-title">Lokasi Kami</h2>
+            <p class="section-subtitle">Kunjungi klinik kami langsung di alamat berikut. Tersedia area parkir yang luas.
+            </p>
+            <div class="map-wrapper">
+                <!-- Google Maps Iframe Placeholder - Ganti src dengan embed link Google Maps yang sesuai -->
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521260322283!2d106.8195613!3d-6.2087634!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f5390917b759%3A0x6b45e67356080477!2sJakarta%2C%20Indonesia!5e0!3m2!1sen!2sid!4v1600000000000!5m2!1sen!2sid"
+                    width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade" title="Lokasi Klinikkupro di Google Maps">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA ========== -->
+    <section class="cta-banner">
+        <div class="container">
+            <h2>Siap untuk Berkunjung?</h2>
+            <p>Booking jadwal Anda sekarang dan nikmati pelayanan kesehatan yang nyaman.</p>
+            <a href="./jadwal.html#booking" class="btn">📅 Booking Online Sekarang</a>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <div class="footer__brand-name">Klinikku<span>pro</span></div>
+                    <p class="footer__brand-desc">
+                        Mitra kesehatan terpercaya untuk keluarga Indonesia. Melayani dengan hati, merawat dengan
+                        profesional.
+                    </p>
+                    <div class="footer__social">
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="Instagram">ig</a>
+                        <a href="#" aria-label="Twitter">x</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer__heading">Navigasi</h4>
+                    <ul class="footer__links">
+                        <li><a href="/index.html">Beranda</a></li>
+                        <li><a href="./profil.html">Tentang Kami</a></li>
+                        <li><a href="./layanan.html">Layanan</a></li>
+                        <li><a href="./jadwal.html">Jadwal Dokter</a></li>
+                        <li><a href="./kontak.html">Kontak</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer__heading">Layanan</h4>
+                    <ul class="footer__links">
+                        <li><a href="./layanan.html">Klinik Umum</a></li>
+                        <li><a href="./layanan.html">Praktik Dokter</a></li>
+                        <li><a href="./layanan.html">Apotek</a></li>
+                        <li><a href="./jadwal.html#booking">Booking Online</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer__heading">Hubungi Kami</h4>
+                    <div class="footer__contact-item">
+                        <span class="footer__contact-icon">📍</span>
+                        <span>Jl. Kesehatan No. 123, Jakarta Selatan 12345</span>
+                    </div>
+                    <div class="footer__contact-item">
+                        <span class="footer__contact-icon">📞</span>
+                        <span>(021) 1234-5678</span>
+                    </div>
+                    <div class="footer__contact-item">
+                        <span class="footer__contact-icon">💬</span>
+                        <span>0812-3456-7890 (WhatsApp)</span>
+                    </div>
+                    <div class="footer__contact-item">
+                        <span class="footer__contact-icon">✉️</span>
+                        <span><a href="/cdn-cgi/l/email-protection" class="__cf_email__"
+                                data-cfemail="a7cec9c1c8e7cccbcec9ceccccd2d7d5c889cec3">[email&#160;protected]</a></span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                &copy; 2026 Klinikkupro. Seluruh hak cipta dilindungi.
+            </div>
+        </div>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+    <script src="/assets/script.js"></script>
+</body>
+
+</html>

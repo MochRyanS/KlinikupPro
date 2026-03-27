@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadwal Dokter & Booking - Klinikkupro</title>
+    <meta name="description"
+        content="Lihat jadwal dokter Klinikkupro dan booking kunjungan Anda secara online dengan mudah dan cepat.">
+    <link rel="stylesheet" crossorigin href="/assets/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container navbar__inner">
+            <a href="/index.html" class="navbar__logo">
+                <img src="/assets_img/klinikkupro.png"
+                    alt="Logo Klinikkupro" style="width:40px;height:40px;object-fit:cover;">
+                <div class="navbar__logo-text">Klinikku<span>pro</span></div>
+            </a>
+            <ul class="navbar__menu" id="navMenu">
+                <li><a href="/index.html" class="navbar__link">Beranda</a></li>
+                <li><a href="./profil.html" class="navbar__link">Tentang Kami</a></li>
+                <li><a href="./layanan.html" class="navbar__link">Layanan</a></li>
+                <li><a href="./jadwal.html" class="navbar__link navbar__link--active">Jadwal Dokter</a></li>
+                <li><a href="./kontak.html" class="navbar__link">Kontak</a></li>
+                <li><a href="#booking" class="btn btn--primary navbar__cta">Booking Online</a></li>
+            </ul>
+            <button class="navbar__toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========== PAGE HEADER ========== -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Jadwal Dokter</h1>
+            <p>Temukan waktu yang tepat untuk berkonsultasi dengan dokter pilihan Anda.</p>
+        </div>
+    </section>
+
+    <!-- ========== JADWAL TABLE ========== -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Jadwal Praktik Mingguan</h2>
+            <p class="section-subtitle">Jadwal dapat berubah sewaktu-waktu. Untuk kepastian, silakan booking terlebih
+                dahulu atau hubungi kami via WhatsApp.</p>
+            <div class="schedule-table-wrapper">
+                <table class="schedule-table">
+                    <thead>
+                        <tr>
+                            <th>Dokter</th>
+                            <th>Spesialisasi</th>
+                            <th>Senin</th>
+                            <th>Selasa</th>
+                            <th>Rabu</th>
+                            <th>Kamis</th>
+                            <th>Jumat</th>
+                            <th>Sabtu</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>dr. Ahmad Fauzi, Sp.PD</strong></td>
+                            <td>Penyakit Dalam</td>
+                            <td>08:00 - 12:00</td>
+                            <td>—</td>
+                            <td>08:00 - 12:00</td>
+                            <td>—</td>
+                            <td>08:00 - 12:00</td>
+                            <td>09:00 - 12:00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>dr. Maya Sari, M.Kes</strong></td>
+                            <td>Dokter Umum</td>
+                            <td>08:00 - 15:00</td>
+                            <td>08:00 - 15:00</td>
+                            <td>08:00 - 15:00</td>
+                            <td>08:00 - 15:00</td>
+                            <td>08:00 - 15:00</td>
+                            <td>08:00 - 12:00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>dr. Reza Pratama, Sp.A</strong></td>
+                            <td>Spesialis Anak</td>
+                            <td>—</td>
+                            <td>09:00 - 14:00</td>
+                            <td>—</td>
+                            <td>09:00 - 14:00</td>
+                            <td>—</td>
+                            <td>09:00 - 12:00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>dr. Lina Kusuma, Sp.OG</strong></td>
+                            <td>Kandungan</td>
+                            <td>13:00 - 17:00</td>
+                            <td>—</td>
+                            <td>13:00 - 17:00</td>
+                            <td>—</td>
+                            <td>13:00 - 17:00</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td><strong>dr. Hendra Wijaya, Sp.KK</strong></td>
+                            <td>Kulit & Kelamin</td>
+                            <td>—</td>
+                            <td>13:00 - 17:00</td>
+                            <td>—</td>
+                            <td>13:00 - 17:00</td>
+                            <td>—</td>
+                            <td>09:00 - 12:00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>dr. Dewi Anggraini, M.Kes</strong></td>
+                            <td>Dokter Umum</td>
+                            <td>13:00 - 20:00</td>
+                            <td>13:00 - 20:00</td>
+                            <td>13:00 - 20:00</td>
+                            <td>13:00 - 20:00</td>
+                            <td>13:00 - 20:00</td>
+                            <td>—</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== BOOKING FORM ========== -->
+    <section class="section section--alt" id="booking">
+        <div class="container">
+            <h2 class="section-title">Booking Online</h2>
+            <p class="section-subtitle">Isi formulir di bawah ini untuk menjadwalkan kunjungan Anda. Kami akan
+                mengonfirmasi melalui WhatsApp.</p>
+            <div class="booking-form">
+                <h3>📅 Formulir Booking</h3>
+                <form id="bookingForm" action="#" method="post">
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap</label>
+                        <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap Anda" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telepon">Nomor WhatsApp</label>
+                        <input type="tel" id="telepon" name="telepon" placeholder="Contoh: 08123456789" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="dokter">Pilih Dokter</label>
+                        <select id="dokter" name="dokter" required>
+                            <option value="">— Pilih Dokter —</option>
+                            <option value="dr-ahmad">dr. Ahmad Fauzi, Sp.PD — Penyakit Dalam</option>
+                            <option value="dr-maya">dr. Maya Sari, M.Kes — Dokter Umum</option>
+                            <option value="dr-reza">dr. Reza Pratama, Sp.A — Spesialis Anak</option>
+                            <option value="dr-lina">dr. Lina Kusuma, Sp.OG — Kandungan</option>
+                            <option value="dr-hendra">dr. Hendra Wijaya, Sp.KK — Kulit & Kelamin</option>
+                            <option value="dr-dewi">dr. Dewi Anggraini, M.Kes — Dokter Umum</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="tanggal">Tanggal Kunjungan</label>
+                        <input type="date" id="tanggal" name="tanggal" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="keluhan">Keluhan Singkat (Opsional)</label>
+                        <textarea id="keluhan" name="keluhan"
+                            placeholder="Ceritakan keluhan Anda secara singkat agar dokter dapat mempersiapkan diri..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary" style="width: 100%; justify-content: center;">Kirim
+                        Booking</button>
+                </form>
+                <p style="text-align: center; margin-top: 16px; font-size: 0.88rem; color: #6c757d;">
+                    Atau booking langsung via
+                    <a href="https://wa.me/6281234567890?text=Halo%20Klinikkupro%2C%20saya%20ingin%20booking%20jadwal%20konsultasi."
+                        target="_blank" style="color: #25d366; font-weight: 600;">WhatsApp →</a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA ========== -->
+    <section class="cta-banner">
+        <div class="container">
+            <h2>Ada Pertanyaan Seputar Jadwal?</h2>
+            <p>Tim kami siap membantu Anda melalui WhatsApp kapan saja.</p>
+            <a href="https://wa.me/6281234567890" target="_blank" class="btn">💬 Hubungi via WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <div class="footer__brand-name">Klinikku<span>pro</span></div>
+                    <p class="footer__brand-desc">
+                        Mitra kesehatan terpercaya untuk keluarga Indonesia. Melayani dengan hati, merawat dengan
+                        profesional.
+                    </p>
+                    <div class="footer__social">
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="Instagram">ig</a>
+                        <a href="#" aria-label="Twitter">x</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer__heading">Navigasi</h4>
+                    <ul class="footer__links">
+                        <li><a href="/index.html">Beranda</a></li>
+                        <li><a href="./profil.html">Tentang Kami</a></li>
+                        <li><a href="./layanan.html">Layanan</a></li>
+                        <li><a href="./jadwal.html">Jadwal Dokter</a></li>
+                        <li><a href="./kontak.html">Kontak</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer__heading">Layanan</h4>
+                    <ul class="footer__links">
+                        <li><a href="./layanan.html">Klinik Umum</a></li>
+                        <li><a href="./layanan.html">Praktik Dokter</a></li>
+                        <li><a href="./layanan.html">Apotek</a></li>
+                        <li><a href="./jadwal.html#booking">Booking Online</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer__heading">Hubungi Kami</h4>
+                    <div class="footer__contact-item">
+                        <span class="footer__contact-icon">📍</span>
+                        <span>Jl. Kesehatan No. 123, Jakarta Selatan 12345</span>
+                    </div>
+                    <div class="footer__contact-item">
+                        <span class="footer__contact-icon">📞</span>
+                        <span>(021) 1234-5678</span>
+                    </div>
+                    <div class="footer__contact-item">
+                        <span class="footer__contact-icon">💬</span>
+                        <span>0812-3456-7890 (WhatsApp)</span>
+                    </div>
+                    <div class="footer__contact-item">
+                        <span class="footer__contact-icon">✉️</span>
+                        <span><a href="/cdn-cgi/l/email-protection" class="__cf_email__"
+                                data-cfemail="3b52555d547b505752555250504e4b495415525f">[email&#160;protected]</a></span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                &copy; 2026 Klinikkupro. Seluruh hak cipta dilindungi.
+            </div>
+        </div>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+    <script src="/assets/script.js"></script>
+</body>
+
+</html>
